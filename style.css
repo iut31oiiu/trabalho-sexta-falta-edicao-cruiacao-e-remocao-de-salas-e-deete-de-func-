@@ -1,0 +1,431 @@
+/* ========================================================= */
+/* ESTILOS GERAIS E LAYOUT PADRÃO */
+/* ========================================================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container principal usado nas páginas de listagem de patrimônio */
+.principal {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1a535c;
+    margin: 10px 0 25px 0;
+    font-size: 1.8em;
+}
+
+/* ========================================================= */
+/* ESTILOS DE LOGIN E CADASTRO (login.php) */
+/* ========================================================= */
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Usa min-height para acomodar o cadastro */
+    background-color: #e9ecef;
+    padding: 40px 10px; /* Padding para telas menores */
+}
+
+.login-container {
+    width: 100%;
+    max-width: 380px; /* Aumentado um pouco para acomodar melhor */
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    color: #1a535c;
+}
+
+.login-container .alerta-erro {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    background-color: #f8d7da;
+    color: #721c24;
+    font-size: 0.9em;
+}
+
+/* Estilos para o formulário de Cadastro dentro do login.php */
+.login-container .form-cadastro {
+    padding-top: 15px;
+}
+
+/* Estilos de Label e Input unificados */
+.login-container label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+.login-container input[type="text"],
+.login-container input[type="number"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+
+/* ========================================================= */
+/* ESTILOS ESPECÍFICOS: INDEX.PHP (Lista de Salas) */
+/* ========================================================= */
+
+.lista-salas {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sala-item {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    background-color: #e0f2f7; 
+    color: #1a535c;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    border: 1px solid #b3e0e9;
+}
+
+.sala-item:hover {
+    background-color: #b3e0e9; 
+}
+
+/* ========================================================= */
+/* ESTILOS DE FILTRO E BOTÕES GERAIS */
+/* ========================================================= */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.filtros > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 120px;
+    flex-grow: 1;
+}
+
+.filtros label {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.filtros input[type="text"],
+.filtros input[type="number"],
+.filtros select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.btn-filtrar {
+    padding: 10px 15px;
+    background-color: #4CAF50; /* Verde de Ação Principal */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s;
+    flex-grow: 0;
+}
+
+.btn-filtrar:hover {
+    background-color: #45a049;
+}
+
+.btn-limpar {
+    padding: 10px 15px;
+    background-color: #f44336; /* Vermelho para limpar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-limpar:hover {
+    background-color: #d32f2f;
+}
+
+.btn-voltar-index {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-voltar-index:hover {
+    background-color: #0056b3;
+}
+
+.btn-novo-patrimonio {
+    background-color: #17a2b8; /* Azul claro/Ciano */
+    padding: 8px 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-novo-patrimonio:hover {
+    background-color: #138496;
+}
+
+/* ========================================================= */
+/* ESTILOS DE TABELA (LISTA DE PATRIMÔNIO) */
+/* ========================================================= */
+
+.principal-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.principal-tabela thead th {
+    background-color: #1a535c; 
+    color: white;
+    padding: 12px 8px;
+    text-align: left;
+    font-weight: normal;
+}
+
+.principal-tabela tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.principal-tabela tbody tr:hover {
+    background-color: #e6f7ff;
+}
+
+.principal-tabela td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: middle;
+}
+
+/* Coluna de Ações */
+.coluna-acoes {
+    display: flex;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.btn-editar, .btn-mover, .btn-deletar {
+    padding: 6px 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 3px;
+    font-size: 0.85em;
+    transition: background-color 0.2s;
+    text-align: center;
+}
+
+.btn-editar {
+    background-color: #ffc107; /* Amarelo */
+}
+
+.btn-editar:hover {
+    background-color: #e0a800;
+}
+
+.btn-mover {
+    background-color: #17a2b8; 
+}
+
+.btn-mover:hover {
+    background-color: #138496;
+}
+
+.btn-deletar {
+    background-color: #dc3545; /* Vermelho */
+}
+
+.btn-deletar:hover {
+    background-color: #c82333;
+}
+
+
+/* ========================================================= */
+/* ESTILOS DE ALERTA E MENSAGEM */
+/* ========================================================= */
+.alerta-patrimonio-movido {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    position: relative;
+    font-weight: normal;
+}
+
+.alerta-patrimonio-movido .fechar {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 1.2em;
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* ========================================================= */
+/* ESTILOS DE FORMULÁRIO (Cria/Edita/Move) */
+/* ========================================================= */
+
+.form-crud, .container-mover {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.form-crud label, .container-mover label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-crud input[type="text"],
+.form-crud input[type="number"],
+.form-crud select,
+.container-mover select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+
+/* ========================================================= */
+/* MEDIA QUERIES (Responsividade) */
+/* ========================================================= */
+
+@media screen and (max-width: 768px) {
+    .filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtros > div {
+        min-width: 100%;
+    }
+
+    .principal {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    /* Tabela no modo Cartão */
+    .principal-tabela {
+        border: 1px solid #ccc;
+        display: block;
+    }
+
+    .principal-tabela thead {
+        display: none;
+    }
+
+    .principal-tabela tr {
+        border: 1px solid #ccc;
+        margin-bottom: 15px;
+        padding: 10px;
+        border-radius: 5px;
+        display: block;
+    }
+    
+    .principal-tabela td {
+        border: none;
+        padding: 8px 0;
+        text-align: left;
+        position: relative;
+        padding-left: 50%;
+        border-bottom: 1px dotted #eee;
+        min-height: 25px; 
+        display: block;
+    }
+    
+    .principal-tabela tr:last-child {
+        border-bottom: none; 
+    }
+
+    /* Criação do Label para o modo Cartão */
+    .principal-tabela td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%; 
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+        text-align: left;
+    }
+
+    /* Ajuste da Coluna de Ações */
+    .principal-tabela .coluna-acoes {
+        padding-left: 10px;
+        display: flex;
+        flex-direction: column; 
+        gap: 5px;
+        margin-top: 10px;
+        padding-bottom: 10px;
+    }
+}
